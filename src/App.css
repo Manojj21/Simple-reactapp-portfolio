@@ -1,28 +1,64 @@
-.App {
-  text-align: center;
+/* Full page layout */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
 }
 
-.App-logo {
-  animation: App-logo-spin infinite 20s linear;
-  height: 80px;
-}
+/* Background container */
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
-.App-header {
-  background-color: #222;
-  height: 150px;
-  padding: 20px;
+  /* Realistic gradient + image feel */
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80");
+  
+  background-size: cover;
+  background-position: center;
   color: white;
 }
 
-.App-title {
-  font-size: 1.5em;
+/* Glass card */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
 }
 
-.App-intro {
-  font-size: large;
+/* Title */
+.card h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
 }
 
-@keyframes App-logo-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+/* Subtitle */
+.card p {
+  font-size: 1.1rem;
+  opacity: 0.85;
+}
+
+/* Button */
+.btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #00c6ff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0072ff;
 }
